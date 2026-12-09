@@ -24,6 +24,10 @@ Hello everyone, my name is Zhongjian Zhang. Currently, I am a fourth-year Ph.D. 
 
 <div class="news-timeline">
   <div class="news-item news-item--featured">
+    <div class="news-date">2026.12</div>
+    <div class="news-content">🎉 Our <a href="https://ieeexplore.ieee.org/abstract/document/11821405/">survey of cross-domain graph learning</a> has been accepted for publication in IEEE TKDE.</div>
+  </div>
+  <div class="news-item news-item--featured">
     <div class="news-date">2026.09</div>
     <div class="news-content">🎉 Our paper <a href="https://arxiv.org/abs/2605.18421">EvoMemBench</a> is accepted to the NeurIPS 2026 Evaluations &amp; Datasets Track.</div>
   </div>
@@ -31,7 +35,7 @@ Hello everyone, my name is Zhongjian Zhang. Currently, I am a fourth-year Ph.D. 
     <div class="news-date">2026.08</div>
     <div class="news-content">💼 I began joint Ph.D. training at the National University of Singapore, supervised by <a href="https://bhooi.github.io/">Prof. Bryan Hooi</a>.</div>
   </div>
-  <div class="news-item news-item--featured">
+  <div class="news-item">
     <div class="news-date">2026.03</div>
     <div class="news-content">🎉 Our papers <a href="https://dl.acm.org/doi/10.1145/3774904.3792832">FRiskGPT</a> and <a href="https://arxiv.org/abs/2603.01385">RGLM</a> are accepted to WWW 2026.</div>
   </div>
@@ -72,6 +76,28 @@ Hello everyone, my name is Zhongjian Zhang. Currently, I am a fourth-year Ph.D. 
 <h1 id="-publications" class="section-heading"><span class="section-heading__emoji">📝</span><span class="section-heading__text">Publications</span><span class="section-heading__note">* Equal contribution</span></h1>
 
 <div class="paper-list">
+  <article class="paper-item">
+    <div class="paper-header">
+      <div class="paper-title">A Survey of Cross-domain Graph Learning: Progress and Future Directions</div>
+      <span class="paper-badge">CCF-A</span>
+    </div>
+    <div class="paper-authors">Haihong Zhao, <strong>Zhongjian Zhang*</strong>, Zhixun Li, Chenyi Zi, Aochuan Chen, Chuan Shi, Fugee Tsung, Jia Li, Jeffrey Xu Yu</div>
+    <div class="paper-meta">IEEE TKDE'26</div>
+    <div class="paper-links">
+      <a href="https://arxiv.org/pdf/2503.11086">Paper</a>
+      <a href="https://mp.weixin.qq.com/s/i9wyeBIr761LRa6iWkuU7g">Blog</a>
+      <a href="https://github.com/cshhzhao/Awesome-Cross-Domain-Graph-Learning">Code</a>
+      <button class="bibtex-btn paper-link-button" data-bibtex="bibtex-cdgl26" onclick="copyBibtex(this)">BibTeX</button>
+    </div>
+    {% raw %}<pre id="bibtex-cdgl26" class="bibtex-content">@article{zhao2026survey,
+  title   = {A Survey of Cross-domain Graph Learning: Progress and Future Directions},
+  author  = {Zhao, Haihong and Zhang, Zhongjian and Li, Zhixun and Zi, Chenyi and Chen, Aochuan and Shi, Chuan and Tsung, Fugee and Li, Jia and Yu, Jeffrey Xu},
+  journal = {IEEE Transactions on Knowledge and Data Engineering},
+  year    = {2026},
+  doi     = {10.1109/TKDE.2026.3759816}
+}</pre>{% endraw %}
+  </article>
+
   <article class="paper-item">
     <div class="paper-header">
       <div class="paper-title">EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective</div>
